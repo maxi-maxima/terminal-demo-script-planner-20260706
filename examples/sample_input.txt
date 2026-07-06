@@ -1,0 +1,4 @@
+```bash
+$ demo --help
+$ rm -rf /
+```
